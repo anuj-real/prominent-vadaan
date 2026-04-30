@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prominent Realty | Premium Real Estate Solutions</title>
+    <style>
+        :root {
+            --primary-navy: #0a192f;
+            --accent-gold: #c5a059;
+            --bg-light: #f8f9fa;
+            --text-dark: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary-navy);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--accent-gold); }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), 
+                        url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; color: var(--accent-gold); }
+
+        .cta-button {
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 15px 35px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover { transform: translateY(-3px); }
+
+        /* Property Grid */
+        .container { max-width: 1100px; margin: 60px auto; padding: 0 20px; }
+
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-size: 2rem; color: var(--primary-navy); }
+        .section-header div { width: 50px; height: 3px; background: var(--accent-gold); margin: 10px auto; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card-img { height: 200px; background: #ddd; width: 100%; }
+
+        .card-body { padding: 25px; }
+        .card-body h3 { margin-top: 0; color: var(--primary-navy); }
+
+        footer {
+            background: var(--primary-navy);
+            color: var(--white);
+            padding: 50px 5% 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Prominent Realty</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Properties</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Transforming Skylines</h1>
+        <p>Premium Freehold Plots & Residential Excellence in Gurgaon</p>
+        <a href="#contact" class="cta-button">Enquire Now</a>
+    </section>
+
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Expertise</h2>
+            <div></div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=400&q=80'); background-size: cover;"></div>
+                <div class="card-body">
+                    <h3>Freehold Plots</h3>
+                    <p>Strategic investment opportunities in high-growth corridors of Sohna and Gurgaon.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1582408921715-18e7806365c1?auto=format&fit=crop&w=400&q=80'); background-size: cover;"></div>
+                <div class="card-body">
+                    <h3>Residential Projects</h3>
+                    <p>Modern living spaces designed with architectural excellence and sustainability.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400&q=80'); background-size: cover;"></div>
+                <div class="card-body">
+                    <h3>Commercial Leasing</h3>
+                    <p>Tailored corporate office solutions and retail spaces for growing businesses.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Prominent Realty. All rights reserved.</p>
+        <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 20px;">Dedicated to Infrastructure Excellence & Professional Trust.</p>
+    </footer>
+
+</body>
+</html>
